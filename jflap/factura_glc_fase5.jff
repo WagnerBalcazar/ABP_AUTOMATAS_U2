@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--Created with JFLAP 7.1.-->
+<structure>
+	<type>grammar</type>
+	<!--The list of productions.-->
+	<production>
+		<left>S</left>
+		<right>aIFDb</right>
+	</production>
+	<production>
+		<left>I</left>
+		<right>cTd</right>
+	</production>
+	<production>
+		<left>F</left>
+		<right>eUf</right>
+	</production>
+	<production>
+		<left>D</left>
+		<right>gLh</right>
+	</production>
+	<production>
+		<left>L</left>
+		<right>LiVj</right>
+	</production>
+	<production>
+		<left>L</left>
+		<right>iVj</right>
+	</production>
+	<production>
+		<left>T</left>
+		<right>x</right>
+	</production>
+	<production>
+		<left>U</left>
+		<right>y</right>
+	</production>
+	<production>
+		<left>V</left>
+		<right>z</right>
+	</production>
+</structure>
