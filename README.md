@@ -1,4 +1,4 @@
-# 🧾 Facturación electrónica — Fase 6
+# 🧾 Facturación electrónica
 
 <p align="center">
   <strong>Prototipo académico de lenguajes formales aplicado a comprobantes electrónicos</strong>
